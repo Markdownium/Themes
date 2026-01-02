@@ -1,0 +1,116 @@
+.post {
+    margin: 40px 0;
+}
+
+.post-header {
+    margin-bottom: 20px;
+}
+
+.post-title {
+    font-size: calc(var(--font-size) * 1.8);
+    margin: 0;
+    line-height: 1.2;
+}
+
+.post-meta {
+    color: var(--footnote-color, var(--text-color));
+    font-size: 0.9em;
+    margin: 10px 0;
+}
+
+.post-content {
+    margin-top: 20px;
+}
+
+.excerpt {
+    margin: 30px 0;
+    padding: 20px 0;
+    border-bottom: 1px solid color-mix(in srgb, var(--text-color) 20%, transparent);
+}
+
+.excerpt:last-child {
+    border-bottom: none;
+}
+
+.excerpt-title {
+    font-size: calc(var(--font-size) * 1.4);
+    margin: 0 0 10px 0;
+}
+
+.excerpt-title a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.excerpt-title a:hover {
+    color: var(--accent-color);
+}
+
+.excerpt-meta {
+    color: var(--footnote-color, var(--text-color));
+    font-size: 0.9em;
+    margin: 5px 0;
+}
+
+.excerpt-summary {
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+.pagination {
+    margin: 40px 0;
+    text-align: center;
+}
+
+.pagination ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.pagination a {
+    color: var(--accent-color);
+    text-decoration: none;
+    padding: 5px 10px;
+    border: 1px solid var(--accent-color);
+    transition: all 0.2s ease;
+}
+
+.pagination a:hover {
+    background: var(--accent-color);
+    color: var(--background-color);
+}
+
+.tags {
+    margin: 20px 0;
+}
+
+.tag {
+    display: inline-block;
+    background: color-mix(in srgb, var(--accent-color) 20%, transparent);
+    color: var(--accent-color);
+    padding: 2px 8px;
+    margin: 2px;
+    border-radius: 2px;
+    font-size: 0.85em;
+    text-decoration: none;
+}
+
+.tag:hover {
+    background: var(--accent-color);
+    color: var(--background-color);
+}

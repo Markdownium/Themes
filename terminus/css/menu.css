@@ -1,0 +1,100 @@
+.main-menu {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin: 20px 1px;
+}
+
+@media (max-width: 684px) {
+    .main-menu {
+        margin: 0;
+    }
+}
+
+.main-menu-items {
+    position: static;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    overflow: visible;
+    border: none;
+    margin: 0;
+    padding-bottom: 10px;
+    width: 100%;
+    background: unset;
+    list-style: none;
+}
+
+@media (max-width: 684px) {
+    .main-menu-items {
+        display: none;
+    }
+
+    .main-menu-items:popover-open {
+        color: var(--accent-color);
+        background: var(--background-color);
+        border: 2px solid var(--accent-color);
+        box-shadow: 0 10px rgb(from var(--accent-color) r g b / 70%), -10px 10px rgb(from var(--accent-color) r g b / 70%), 10px 10px rgb(from var(--accent-color) r g b / 70%);
+        padding: 10px;
+        display: flex;
+        column-gap: 10px;
+        flex-direction: column;
+        margin-top: calc(40px + var(--line-height));
+        margin-inline: auto 20px;
+        max-width: 33vw;
+        width: fit-content;
+    }
+
+    .main-menu-items > li > a {
+        display: block;
+        padding: 5px;
+    }
+}
+
+.main-menu-dropdown-button {
+    display: none;
+    border: 2px solid;
+    margin-inline-start: 10px;
+    padding: 3px 8px;
+    height: 100%;
+}
+
+@media (max-width: 684px) {
+    .main-menu-dropdown-button {
+        display: flex;
+    }
+}
+
+.main-menu-dropdown-button::after {
+    content: '';
+    border: 0.35rem solid transparent;
+    border-top-color: var(--accent-color);
+    margin-inline-start: 0.5em;
+    transform: translateY(0.15em);
+}
+
+.skip-to-content {
+    color: var(--accent-color);
+    background: var(--background-color);
+    border: 2px solid var(--accent-color);
+    box-shadow: 0 10px rgb(from var(--accent-color) r g b / 70%), -10px 10px rgb(from var(--accent-color) r g b / 70%), 10px 10px rgb(from var(--accent-color) r g b / 70%);
+    padding: 10px;
+    position: fixed;
+    top: 40px;
+    left: -1vw;
+    z-index: 99;
+    transform: translateX(-100vw);
+    text-align: center;
+}
+
+@media (max-width: 684px) {
+    .skip-to-content {
+        top: 20px;
+    }
+}
+
+.skip-to-content:focus {
+    left: 50%;
+    transform: translateX(-50%);
+    outline: none;
+}

@@ -1,0 +1,66 @@
+pre {
+    position: relative;
+}
+
+.copy-button {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: var(--accent-color);
+    color: var(--background-color);
+    border: none;
+    padding: 5px 10px;
+    font-size: 0.8em;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+pre:hover .copy-button {
+    opacity: 1;
+}
+
+.copy-button:hover {
+    background: color-mix(in srgb, var(--accent-color) 80%, var(--background-color));
+}
+
+.copy-button.copied {
+    background: color-mix(in srgb, var(--accent-color) 60%, var(--background-color));
+}
+
+.hljs {
+    background: color-mix(in srgb, var(--text-color) 5%, transparent) !important;
+    color: var(--text-color) !important;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table th,
+table td {
+    border: 2px solid var(--text-color);
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background: color-mix(in srgb, var(--accent-color) 20%, transparent);
+    color: var(--text-color);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+code {
+    font-family: 'Fira Code', Monaco, Consolas, 'Ubuntu Mono', monospace !important;
+}
+
+pre code {
+    background: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}

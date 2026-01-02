@@ -1,0 +1,53 @@
+.footer {
+    margin-top: auto;
+}
+
+.socials {
+    text-align: center;
+}
+
+.socials ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-link {
+    color: var(--accent-color);
+    text-decoration: none;
+    opacity: 0.8;
+    transition: opacity 0.2s ease;
+}
+
+.social-link:hover {
+    opacity: 1;
+}
+
+.social-link svg {
+    width: 20px;
+    height: 20px;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: var(--footnote-color, var(--text-color));
+    opacity: 0.7;
+}
+
+.copyright span {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.copyright a {
+    color: var(--text-color);
+}
+
+.copyright a:hover {
+    color: var(--accent-color);
+}
